@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard - Clinic Tracker{% endblock %}
+{% block content %}
+    <div class="container">
+        <h1 class="page-title">Dashboard</h1>
+        <p class="page-subtitle">Manage your clinic efficiently</p>
+
+        <div class="dashboard-grid">
+            <div class="dashboard-card">
+                <div class="card-icon">👥</div>
+                <h3>View Patients</h3>
+                <p>Browse all patient records and their details</p>
+                <a href="/view-patients/" class="btn btn-primary">View All</a>
+            </div>
+            <div class="dashboard-card">
+                <div class="card-icon">➕</div>
+                <h3>Add Patient</h3>
+                <p>Register a new patient to the system</p>
+                <a href="/add-patient/" class="btn btn-primary">Add New</a>
+            </div>
+            <div class="dashboard-card">
+                <div class="card-icon">🏠</div>
+                <h3>Home</h3>
+                <p>Return to the main home page</p>
+                <a href="/" class="btn btn-secondary">Go Home</a>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-number">+50</div>
+                <div class="stat-label">Total Patients</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Data Integrity</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">System Running</div>
+            </div>
+        </div>
+    </div>
+{% endblock %}

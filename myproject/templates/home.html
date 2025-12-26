@@ -1,0 +1,72 @@
+{% extends 'base.html' %}
+{% block title %}Home - Clinic Tracker{% endblock %}
+{% block content %}
+    <section class="hero">
+        <div class="hero-content container">
+            <h1>Clinic Tracker</h1>
+            <p>Manage patient records, appointments, and clinical notes with ease</p>
+            <div class="cta-buttons">
+                <a href="/view-patients/" class="btn btn-primary">View Patients</a>
+                <a href="/add-patient/" class="btn btn-secondary">Add New Patient</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features container">
+            <div class="section-title">
+                <h2>Why Choose Clinic Tracker?</h2>
+                <p>Essential features for modern clinical workflows</p>
+            </div>
+        <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🩺</div>
+                    <h3>Patient Records</h3>
+                    <p>Easily manage patient demographics, history, and contact details</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📅</div>
+                    <h3>Appointments</h3>
+                    <p>Schedule and track patient visits and reminders</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>HIPAA-Ready</h3>
+                    <p>Keep patient data secure with strong access controls</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Fast & Reliable</h3>
+                    <p>Optimized performance for busy clinics</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧾</div>
+                    <h3>Clinical Notes</h3>
+                    <p>Record encounters and export visit summaries</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Regular Updates</h3>
+                    <p>Continuous improvements and new features delivered regularly</p>
+                </div>
+        </div>
+    </section>
+
+    <section class="stats container">
+        <div class="stat">
+            <div class="stat-number">100+</div>
+            <div class="stat-label">Patients Managed</div>
+        </div>
+        <div class="stat">
+            <div class="stat-number">99.9%</div>
+            <div class="stat-label">Uptime</div>
+        </div>
+        <div class="stat">
+            <div class="stat-number">24/7</div>
+            <div class="stat-label">Availability</div>
+        </div>
+        <div class="stat">
+            <div class="stat-number">0%</div>
+            <div class="stat-label">Data Loss</div>
+        </div>
+    </section>
+{% endblock %}

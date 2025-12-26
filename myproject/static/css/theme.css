@@ -1,0 +1,117 @@
+:root{
+  /* Dark theme (default): Forest greens */
+  --bg: #071a0f; /* deep forest */
+  --card: rgba(10,40,30,0.14);
+  --muted: #9bb3a4;
+  --text: #eaf6ef;
+  --accent-start: #2f8f4a; /* deep green */
+  --accent-end: #a3e77a;   /* light mint */
+  --surface: rgba(10,20,15,0.8);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  background-color:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+header{background-color:rgba(15,23,42,0.8);backdrop-filter:blur(6px);padding:1rem 2rem;border-bottom:1px solid rgba(100,116,139,0.12);position:sticky;top:0;z-index:100}
+nav{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:1.4rem;font-weight:800;background:linear-gradient(135deg,var(--accent-start),var(--accent-end));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.nav-links{display:flex;gap:1.25rem;list-style:none}
+.nav-links a{color:var(--text);opacity:.86;text-decoration:none;font-weight:500;position:relative}
+.nav-links a:hover{color:var(--accent-start)}
+.nav-links a::after{content:'';position:absolute;left:0;bottom:-5px;width:0;height:2px;background:linear-gradient(90deg,var(--accent-start),var(--accent-end));transition:width .25s}
+.nav-links a:hover::after{width:100%}
+
+.container{max-width:1200px;margin:0 auto;padding:3rem 2rem}
+
+.btn{padding:.75rem 1.25rem;border-radius:8px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
+.btn-primary{background:linear-gradient(135deg,var(--accent-start),var(--accent-end));color:#fff}
+.btn-secondary{background:transparent;color:var(--accent-start);border:2px solid var(--accent-start)}
+
+/* Hero */
+.hero{height:80vh;display:flex;align-items:center;justify-content:center;padding:4rem 2rem;background:linear-gradient(135deg,rgba(7,26,20,0.25),rgba(34,139,34,0.03))}
+.hero h1{font-size:3rem;font-weight:800;background:linear-gradient(135deg,var(--accent-start),var(--accent-end));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:var(--muted);font-size:1.05rem}
+.cta-buttons{margin-top:1.5rem;display:flex;gap:1rem}
+
+/* Cards / Features */
+.features{padding:4rem 2rem}
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem}
+.feature-card{background:linear-gradient(135deg,rgba(7,26,20,0.12),rgba(34,139,34,0.03));border:1px solid rgba(100,116,139,0.12);padding:1.5rem;border-radius:10px}
+
+/* Tables */
+.table-wrapper{overflow-x:auto;background:linear-gradient(135deg,rgba(7,26,20,0.04),rgba(34,139,34,0.03));border:1px solid rgba(100,116,139,0.08);border-radius:12px}
+table{width:100%;border-collapse:collapse}
+thead{background:linear-gradient(135deg,rgba(47,129,76,0.06),rgba(163,231,122,0.04));border-bottom:1px solid rgba(100,116,139,0.08)}
+th{padding:1rem;text-align:left;color:var(--accent-start);font-weight:600}
+td{padding:1rem;border-bottom:1px solid rgba(100,116,139,0.06);color:var(--text)}
+
+/* Forms */
+.form-wrapper{background:linear-gradient(135deg,rgba(7,26,20,0.10),rgba(34,139,34,0.03));padding:2rem;border-radius:12px;border:1px solid rgba(100,116,139,0.08)}
+form input, form select, form textarea{width:100%;padding:.75rem;border-radius:8px;border:1px solid rgba(100,116,139,0.08);background:rgba(10,20,15,0.6);color:var(--text)}
+
+  .form-input:focus{outline:none;box-shadow:0 6px 20px rgba(251,113,133,0.12);border-color:var(--accent-start)}
+.form-input:focus{outline:none;box-shadow:0 6px 20px rgba(43,154,243,0.08);border-color:var(--accent-start)}
+
+/* Dashboard */
+.dashboard-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem}
+.dashboard-card{padding:1.5rem;border-radius:10px;background:linear-gradient(135deg,rgba(7,26,20,0.10),rgba(34,139,34,0.03));border:1px solid rgba(100,116,139,0.08)}
+
+footer{background:var(--surface);padding:1.5rem;text-align:center;border-top:1px solid rgba(100,116,139,0.06);color:var(--muted);margin-top:2rem}
+
+@media(max-width:768px){.hero h1{font-size:2rem}.nav-links{gap:.75rem}.container{padding:1.25rem}}
+
+ /* Light theme variables and helpers */
+[data-theme="light"]{
+  /* Light theme: Soft forest mint */
+  --bg: #f6fff6;
+  --card: rgba(56,161,105,0.06);
+  --muted: #315042;
+  --text: #072014;
+  --accent-start: #4ade80;
+  --accent-end: #16a34a;
+  --surface: #ffffff;
+}
+
+/* Toggle button visible state */
+#theme-toggle{display:inline-flex;align-items:center;justify-content:center;width:40px;height:36px}
+
+/* Smooth transitions for theme changes */
+:root, html[data-theme]{transition:background-color 220ms ease,color 220ms ease}
+
+/* Utility to ensure elements using background-color update smoothly */
+*{transition:background-color 220ms ease,color 220ms ease}
+/* Page headers and badges */
+.page-header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1.25rem}
+.page-title{font-size:1.5rem;font-weight:700;margin-bottom:0.25rem}
+.page-subtitle{color:var(--muted);margin-bottom:1rem}
+.stat{display:inline-block;padding:.75rem 1rem;border-radius:8px;background:var(--surface);margin:.5rem;color:var(--text)}
+.stat-number{font-weight:800;font-size:1.25rem}
+.stat-label{color:var(--muted);font-size:.9rem}
+
+/* Badges and action area */
+.badge{background:rgba(43,154,243,0.12);padding:0.25rem 0.5rem;border-radius:6px;color:var(--accent-start);font-weight:600}
+.action-buttons{display:flex;gap:.5rem}
+.student-count{margin-top:.75rem;color:var(--muted)}
+
+/* Empty state */
+.empty-state{display:flex;flex-direction:column;align-items:center;gap:.75rem;padding:2rem;border-radius:10px;background:linear-gradient(135deg,rgba(7,20,40,0.03),rgba(124,58,237,0.02));border:1px solid rgba(100,116,139,0.06);text-align:center}
+.empty-state h2{margin:0}
+
+/* Form container helpers */
+.form-container{max-width:700px;margin:2rem auto}
+.form-description{color:var(--muted);margin-bottom:1rem}
+
+/* Responsive tweaks for header/nav */
+.site-nav{display:flex;align-items:center;gap:1rem}
+.nav-actions{display:flex;align-items:center;gap:1rem}
+.logo-link{display:flex;align-items:center;gap:.5rem}
+
+@media(max-width:720px){
+  .nav-links{display:none}
+}
+

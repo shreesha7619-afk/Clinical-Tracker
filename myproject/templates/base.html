@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>{% block title %}Clinic Tracker{% endblock %}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/theme.css' %}">
+    <meta name="theme-color" content="#071a0f">
+    {% block head %}{% endblock %}
+    <style>
+      .theme-toggle{background:transparent;border:0;color:inherit;font-size:1.1rem;cursor:pointer;padding:.35rem;border-radius:8px}
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="site-nav container">
+            <div class="logo-link">
+                <div class="logo">🏥 Clinic Tracker</div>
+            </div>
+
+            <div class="nav-actions">
+                <ul class="nav-links">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/dashboard/">Dashboard</a></li>
+                    <li><a href="/view-patients/">Patients</a></li>
+                    <li><a href="/add-patient/">Add</a></li>
+                </ul>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Clinic Tracker. All rights reserved.</p>
+    </footer>
+
+    <script src="{% static 'js/theme-toggle.js' %}"></script>
+</body>
+</html>
